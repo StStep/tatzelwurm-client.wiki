@@ -1,5 +1,4 @@
-Welcome to the wiki for the client portion of the game Code-name Tatzelwurm.
-It is a simultaneous-turn mass-battle game.
+Welcome to the wiki for the client portion of the game Tatzelwurm, a simultaneous-turn mass-battle game.
 
 This game targets the following ideas:
 
