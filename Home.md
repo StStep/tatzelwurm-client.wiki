@@ -1,4 +1,5 @@
 Welcome to the wiki for the client portion of the game Tatzelwurm, a simultaneous-turn mass-battle game.
+The wiki for the server side of the game is [here](https://github.com/StStep/tatzelwurm-server/wiki).
 
 This game targets the following ideas:
 
