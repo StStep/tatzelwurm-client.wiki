@@ -1,4 +1,21 @@
-### Stage 1 (0.1)
+The development stages are as follows, in order of implementation.
+
+### Stage 1 - Battlefield View Test-Bench
+
+The Battlefield View scene can be used by a test-bench to display basic information using primitive shapes.
+There will be hover feedback, but most of the rendering options will not be implemented.
+
+### Stage 2 - Command GUI Integration
+
+A minimal Main scene and the Command GUI scene will be created using the Battlefield View Scene to debug.
+They will be integrated so that the Command GUI will make changes to the Battlefield View.
+
+* Only movement commands
+* No validation.
+* No enemy units
+* No unit stats taken into account
+
+### Stage N - v0.1
 
 This stage focuses on the initial mid-game UI, unit movement, and simulator input.
 
