@@ -1,14 +1,12 @@
-Welcome to the wiki for the client portion of the game Tatzelwurm, a 1v1 online multiplayer simultaneous-turn mass-battle game.
-It ss open-source and easily configurable, designers can make their own rule-sets and narrative settings
+Welcome to the wiki for the client portion of the game Tatzelwurm, an open-source 1v1 online multiplayer simultaneous-turn mass-battle game.
 The wiki for the server side of the game is [here](https://github.com/StStep/tatzelwurm-server/wiki).
 
-This game targets the following ideas, see [Goals}(https://github.com/StStep/tatzelwurm-client/wiki/Goals):
+This game targets the following ideas, see [Goals](https://github.com/StStep/tatzelwurm-client/wiki/Goals):
 
-* Strategy over tactics
-* Feel like planning out a battle
-* Units have predictable movement
-* Asymmetrical army composition
-* Ability to learn and expect movement patterns and actions but still allowing surprise
+* _Strategy over tactics_ - It feels like planning out a battle instead of just reacting to your opponent
+* _Opponent decisions and actions are predictable_ - An unpredictable simul-turn game is frustrating
+* _Easily configurable_ - Designers can make their own rule-sets and narrative settings without code changes
+* _Asynchronous simulation_ - The turn resolution simulation can be CPU intensive since it doesn't need to be real-time
 
 ### Game Flow
 
