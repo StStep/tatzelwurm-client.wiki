@@ -9,7 +9,7 @@
     1. A match has a set maximum number of turns
 
 1. Multiple setup phases allowing opponent to reaction to each other before battle
-1. A Game occurs within a single rule-set and narrative setting pair
+1. A match occurs within a single rule-set and narrative setting pair
 1. Predictability with surprise
 
     1. Enemy composition is predictable
