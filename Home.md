@@ -6,7 +6,7 @@ This game targets the following ideas, see [Goals](https://github.com/StStep/tat
 * _Strategy over tactics_ - It feels like planning out a battle instead of just reacting to your opponent
 * _Opponent decisions and actions are predictable_ - An unpredictable simul-turn game is frustrating
 * _Easily configurable_ - Designers can make their own rule-sets and narrative settings without code changes
-* _Asynchronous simulation_ - The turn resolution simulation can be CPU intensive since it doesn't need to be real-time
+* _Asynchronous simulation_ - The turn resolution simulation can be CPU intensive since it isn't real-time
 
 ### Game Flow
 
