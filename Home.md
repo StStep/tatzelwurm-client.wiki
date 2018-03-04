@@ -1,7 +1,8 @@
-Welcome to the wiki for the client portion of the game Tatzelwurm, a simultaneous-turn mass-battle game.
+Welcome to the wiki for the client portion of the game Tatzelwurm, a 1v1 online multiplayer simultaneous-turn mass-battle game.
+It ss open-source and easily configurable, designers can make their own rule-sets and narrative settings
 The wiki for the server side of the game is [here](https://github.com/StStep/tatzelwurm-server/wiki).
 
-This game targets the following ideas:
+This game targets the following ideas, see [Goals}(https://github.com/StStep/tatzelwurm-client/wiki/Goals):
 
 * Strategy over tactics
 * Feel like planning out a battle
