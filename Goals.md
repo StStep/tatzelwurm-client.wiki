@@ -1,3 +1,5 @@
+## Gameplay Goals
+
 1. It is a 1v1 multiplayer simultaneous turn mass-battle strategy game
 
     1. About a 30 min estimated match-time for knowledgeable and available players
@@ -43,3 +45,9 @@
     1. Narrative settings are only compatible with predetermined rule-sets
     1. Matches, therefore balancing, will only occur within a single narrative setting rule-set pair
     1. The server enforces the chosen configuration
+
+## Project Goals
+
+1. Open-Source Project
+1. Individuals can setup their own servers easily enough
+1. A few trusted servers should form the bulk of game hosting.
