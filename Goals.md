@@ -50,4 +50,4 @@
 
 1. Open-Source Project
 1. Individuals can setup their own servers easily enough
-1. A few trusted servers should form the bulk of game hosting.
+1. A few trusted servers should form the bulk of game hosting, with small game groups hosting servers between them
