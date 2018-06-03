@@ -34,6 +34,8 @@ Two separate clients connect to a common single server to play a match.
 The server application contains the simulation process and match arbitration.
 The client application contains the user interfaces for match creation, command input, and viewing the turn resolutions.
 
+See [Client and Server Communication](https://github.com/StStep/tatzelwurm-client/wiki/Client-and-Server-Communication)
+
 ### Components
 
 The client is the primary interface for the player, and is separated into the following components:
